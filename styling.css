@@ -1,0 +1,123 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f6ff;
+}
+
+.container {
+  width: 500px;
+  margin: 30px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+
+h2 {
+  text-align: center;
+  margin-bottom: 20px;
+}
+  
+label {
+  margin-top: 5px;
+  margin-bottom: 2px;
+  display: block;
+}
+
+input, textarea {
+  padding: 8px;
+  /* margin-top: 5px; */
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+select {
+  width: 100%;
+  padding: 8px;
+  /* margin-top: 5px; */
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+textarea {
+  height: 70px;
+}
+
+.btn-group {
+  margin-top: 15px;
+  /* display: flex; */
+  justify-content: space-between;
+}
+
+.btn-submit{
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+
+}
+
+.btn-reset{
+  background: #d21616;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 100px;
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 8px;
+  text-align: left;
+}
+
+.wajib {
+  color: red;
+}
+
+tr:nth-child(odd) {
+  background-color: #dddddd;
+}
+
+.btn-daftarulang {
+  display: block;
+  margin: 0 auto;
+  margin-top: 15px;
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+.home {
+  border: 1px solid #007bff;
+  background: #1b1b1b;
+  padding: 10px;
+  padding-left: 326px;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  width: 100%;
+  text-align: center;
+}
+
+.btn-dashboard {
+  width: 100%;
+  margin-top: 5px;
+  background: #161616;
+  color: white;
+  border: none;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
